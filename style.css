@@ -1,0 +1,119 @@
+.container{
+    position: absolute;
+    left: 11px;
+    top: -39px;
+    
+}
+
+body{
+    background-color: #171717;
+}
+
+.name{
+    color:#ffffff;
+    position: relative;
+    left: 622px;
+    top: -61px;
+    font-size: 70px;
+    text-decoration: underline;
+}
+
+.pronouns{
+    color:#ffffff;
+    position: relative;
+    left: 881px;
+    top: -132px;
+    font-size: 42px;
+    
+}
+
+.age{
+    color:#ffffff;
+    position: relative;
+    left: 622px;
+    top: -222px;
+    font-size: 42px;
+}
+
+.like{
+    color:#ffffff;
+     position: relative;
+    left: 622px;
+    font-size:34px;
+    border: 5px solid #ffffff;
+    width: 960px;
+    height: 130px;
+    top:-206px;
+}
+
+.likes{
+     position: relative;
+    left: 10px;
+    bottom: 198px;
+    font-size: 42px;
+    color:#ea6d00; 
+}
+
+.hate{
+    color:#ffffff;
+     position: relative;
+    left: 622px;
+    top: -152px;
+    font-size:34px;
+    border: 5px solid #ffffff;
+    height: 75px;
+    width: 960px;
+
+}
+
+.hates{
+     position: relative;
+    left: 10px;
+    bottom: 157px;
+    font-size: 42px;
+    color:#ea6d00
+}
+
+.About{
+    position: relative;
+    left: 10px;
+    bottom: 239px;
+    color:#ea6d00;
+    font-size: 42px;
+    
+}
+
+.about{
+    color: #ffffff;
+    position: relative;
+    left: 63px;
+    bottom: 55px;
+    border: 5px solid #ffffff;
+    font-size: 34px;
+    width: 1743px;
+    height: 156px;
+}
+
+.type{
+    color: #ffffff;
+    position: relative;
+    left: 622px;
+    bottom: 88px;
+    border: 6px solid #ffffff;
+    font-size: 34px;
+    width: 960px;
+    height: 118px;
+    }
+
+.Type{
+   position: relative;
+    left: 10px;
+    bottom: 205px;
+    color:#ea6d00;
+    font-size: 42px; 
+}
+
+.profile{
+    position: relative;
+    left: 130px;
+}
